@@ -1,0 +1,95 @@
+@use "sass:color";
+@use 'sass:math';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(0, 0, 0, 0.795);
+    color: white;
+    font-family: 'Courier New', Courier;
+}
+
+// base
+@import './variables';
+@import './colors';
+
+// components
+@import './components/button';
+@import './components/card';
+
+nav {
+    padding: $base-padding;
+    background-color: color.adjust($primary-color, $lightness: 5%);
+
+    #logo {
+        font-weight: bold;
+        color: white;
+    }
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 15px;
+        background-color: $primary-color;
+        padding: $base-padding;
+
+        li a {
+            text-decoration: none;
+            color: white;
+            padding: calc($base-padding / 2);
+            border-radius: calc($border-radius / 2);
+
+            &:hover {
+                background-color: color.adjust($primary-color, $lightness: 90%);
+                color: black;
+                font-weight: bold;
+            }
+        }
+    }
+}
+
+.hero {
+    padding: $base-padding * 2;
+    margin-right: 35%;
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: $base-margin;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+        margin-bottom: $base-margin * 2;
+    }
+}
+
+.container {
+    padding: 0 $base-padding*2;
+}
+
+section {
+    margin-bottom: $base-margin * 4;
+
+
+    &.colors {
+        display: flex;
+        flex-wrap: wrap;
+        gap: $base-margin * 2;
+        margin-top: $base-margin * 0.5;
+
+        h3{
+            margin-bottom: calc($base-margin / 4);
+
+        }
+
+        // selecting 3rd div
+        :nth-child(3) > p {
+            color: black;
+        }
+    }
+}

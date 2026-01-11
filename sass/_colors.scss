@@ -1,0 +1,33 @@
+@each $key, $value in $colors {
+    .text-#{$key} {
+        color: $value;
+    }
+
+    .bg-#{$key} {
+        background-color: $value;
+    }
+
+    @if($key !='white' and $key !='black') {
+        // lighten variants (20%, 40%, 60%, 80%)
+        @for $i from 1 through 4 {
+            .text-#{$key}-light-#{$i} {
+                color: color.mix($value, white, $i * 20%);
+            }
+
+            .bg-#{$key}-light-#{$i} {
+                background-color: color.mix($value, white, $i * 20%);
+            }
+        }
+
+        // darken variants (20%, 40%, 60%, 80%)
+        @for $i from 1 through 4 {
+            .text-#{$key}-dark-#{$i} {
+                color: color.mix($value, black, $i * 20%);
+            }
+
+            .bg-#{$key}-dark-#{$i} {
+                background-color: color.mix($value, black, $i * 20%);
+            }
+        }
+    }
+}

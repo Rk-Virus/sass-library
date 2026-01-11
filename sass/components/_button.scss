@@ -1,0 +1,56 @@
+// components/_button.scss
+.btn-primary {
+    background-color: $primary-color;
+    color: white;
+    border: $border-width solid color.adjust($primary-color, $lightness: 5%);
+    padding: calc($base-padding / 1.5) $base-padding * 2;
+    border-radius: $border-radius;
+    cursor: pointer;
+
+    &:hover {
+        background-color: color.adjust($primary-color, $lightness: 80%);
+        color: $primary-color;
+    }
+}
+
+.btn-secondary {
+    background-color: $secondary-color;
+    color: white;
+    border: $border-width solid color.adjust($secondary-color, $lightness: 5%);
+    padding: calc($base-padding / 1.5) $base-padding * 2;
+    border-radius: $border-radius;
+    cursor: pointer;
+
+    &:hover {
+        background-color: color.adjust($secondary-color, $lightness: 80%);
+        color: $secondary-color;
+    }
+}
+
+.btn-error {
+    background-color: $error-color;
+    color: white;
+    border: $border-width solid color.adjust($error-color, $lightness: 5%);
+    padding: calc($base-padding / 1.5) $base-padding * 2;
+    border-radius: $border-radius;
+    cursor: pointer;
+
+    &:hover {
+        background-color: color.adjust($error-color, $lightness: 80%);
+        color: $error-color;
+    }
+}
+
+.btn-warning {
+    background-color: $warning-color;
+    color: white;
+    border: $border-width solid color.adjust($warning-color, $lightness: 5%);
+    padding: calc($base-padding / 1.5) $base-padding * 2;
+    border-radius: $border-radius;
+    cursor: pointer;
+
+    &:hover {
+        background-color: color.adjust($warning-color, $lightness: 80%);
+        color: $warning-color;
+    }
+}

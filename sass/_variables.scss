@@ -1,0 +1,33 @@
+
+// base colors
+$primary-color: #3498db;
+$secondary-color: #2ecc71;
+$error-color: #e74c3c;
+$warning-color: #f39c12;
+
+// color palette
+$colors : (
+    'primary': $primary-color,
+    'secondary': $secondary-color,
+    'error': $error-color,
+    'warning': $warning-color,
+    'pink': #ff69b4,
+    'purple': #9b59b6,
+    'gray': #7f8c8d,
+    'orange': #e67e22,
+    'cyan': #1abc9c,
+);
+
+// spacing
+$base-margin: 0.75rem;
+$base-padding: 0.75rem;
+
+// Border
+$border-radius: 10px;
+$border-width: 2px;
+
+// Typography
+$font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$base-font-size: 1rem;
+$font-size-large: $base-font-size * 1.25;
+$font-size-small: $base-font-size * 0.875;

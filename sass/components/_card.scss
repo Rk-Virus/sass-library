@@ -1,0 +1,34 @@
+// components/_card.scss
+@use 'sass:map';
+@use 'sass:color';
+
+.card {
+    padding: $base-padding;
+    border: $border-width solid map.get($map: $colors, $key: "light-green");
+    border-radius: calc($border-radius / 1);
+    max-width: 300px;
+    display: inline-block;
+    box-shadow: inset 0 0 5px white;
+    background-color: color.adjust($primary-color, $lightness: -90%);
+
+    &:hover{
+        box-shadow: 0 0 5px white;
+    }
+    .card-image {
+        width: 100%;
+        border-radius: calc($border-radius / 1);
+        margin-bottom: $base-margin;
+    }
+
+    .card-title{
+        font-size: $font-size-large;
+        margin-bottom: $base-margin;
+        font-family: $font-family;
+    }
+    .card-content {
+        font-size: $base-font-size;
+        font-family: $font-family;
+        color: white;
+        margin-bottom: $base-margin;
+    }
+}
